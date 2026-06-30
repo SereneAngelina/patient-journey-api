@@ -1,0 +1,20 @@
+# Virtual environment
+venv/
+
+# Environment files
+.env
+.env.test
+.env.docker
+
+# IDE
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+
+# Pytest
+.pytest_cache/
+
+# macOS
+.DS_Store
